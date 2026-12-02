@@ -999,6 +999,13 @@
   <url>
     <loc>https://theunplayednote.com/en/under-the-atom-chip/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/under-the-atom-chip/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/sous-la-puce-atomique/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://theunplayednote.com/fr/sous-la-puce-atomique/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/under-the-atom-chip/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/sous-la-puce-atomique/"/>
     <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>
