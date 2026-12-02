@@ -48,10 +48,11 @@
           "El signo de la fase medida depende de qué relato se use, y las franjas siguen un coseno, que da el mismo recuento de átomos para una fase y para su opuesta."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [],
-      "at": 1796204522
+      "at": 1796204522,
+      "approved_at": 1796204767
     },
     "he": {
       "edition": {
