@@ -21,10 +21,11 @@
           "Le signe de la phase mesurée dépend du récit employé, et les franges suivent un cosinus, qui donne le même comptage d'atomes pour une phase et pour son opposé."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [],
-      "at": 1796204496
+      "at": 1796204496,
+      "approved_at": 1796204763
     },
     "es": {
       "edition": {
