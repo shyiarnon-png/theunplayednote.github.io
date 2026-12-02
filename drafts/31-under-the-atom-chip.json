@@ -1,0 +1,32 @@
+{
+  "languages": {
+    "en": {
+      "edition": {
+        "slug": "under-the-atom-chip",
+        "title": "Under the atom chip",
+        "subtitle": "What two counts of atoms record after a fall lasting two thousandths of a second.",
+        "lede": "In a study published September 2 in Science Advances, physicists at Ben-Gurion University of the Negev, with colleagues in Germany and Britain, split atoms of rubidium so that one…",
+        "source": "Source: Dobkowski, Trok, Skakunenko, Japha, Groswasser, Efremov, Marletto, Fuentes, Penrose, Vedral, Schleich and Folman, Science Advances (2026); open-access version at arXiv:2502.14535.",
+        "tag": "Jewish World",
+        "news": {
+          "source": "Source: Dobkowski, Trok, Skakunenko, Japha, Groswasser, Efremov, Marletto, Fuentes, Penrose, Vedral, Schleich and Folman, Science Advances (2026); open-access version at arXiv:2502.14535.",
+          "text": "In a study published September 2 in Science Advances, physicists at Ben-Gurion University of the Negev, with colleagues in Germany and Britain, split atoms of rubidium so that one part was held still below an atom chip while the other fell freely, then recombined them. The phase they measured agrees with the predicted phase of a free-falling object."
+        },
+        "body": [
+          "The experiment begins with a cloud of rubidium atoms cooled until they share a single quantum state, held about a tenth of a millimeter below the surface of an atom chip. A microwave pulse divides each atom between two internal states, one that responds to magnetic fields and one that barely does. One part is launched upward by a magnetic pulse, then switched into the state that barely responds, so that from then on it moves under gravity alone, rising and falling for up to about two thousand microseconds. The other part is held where it is by a magnetic gradient that cancels gravity, at rest relative to the laboratory and to the Earth beneath it. At their farthest, the two parts are about seven and a half micrometers apart.",
+          "Charles Galton Darwin and Earle Kennard wrote down the phase of a falling quantum particle in 1927. Experiments with neutrons and with atoms have since measured the effect of gravity on matter waves, though not, the authors write, this phase.",
+          "In the laboratory's account of the fall, gravity is a force acting on the part in flight, and a quantum phase builds up along its path.",
+          "The account Einstein made possible travels with the falling part. In it there is no gravity to speak of, and the falling part gathers no phase beyond that of its own free motion. The part held under the chip is now the one being accelerated, and the difference between the two comes out with its sign reversed.",
+          "At the end of the fall, the same magnetic pulse that launched the falling part is applied again to stop it, and a further pulse brings the two parts back together. The team then counts the atoms that come out in each of two outputs. As the fall is lengthened, the counts swing back and forth about thirteen times, some eighty radians of phase. One series of 633 cycles, thirty seconds each, ran for a little over five hours. The phase the counts trace agrees with the predicted phase to within about 2.5 percent. In April 2025, two other physicists, Peter Asenbaum and Chris Overstreet, posted a comment on arXiv arguing that the observed shift comes from the magnetic gradient and the atoms' inertial mass, with no part played by the uniform pull of gravity. The team replied the same month that its interferometer is sensitive to a uniform gravitational field.",
+          "The sign of the measured phase depends on which account is used, and the fringes follow a cosine, which gives the same count of atoms for a phase and for its opposite."
+        ]
+      },
+      "approved": true,
+      "provider": "author",
+      "findings": [],
+      "at": 1796204454
+    }
+  },
+  "order": 31,
+  "published": "2026-12-02"
+}
