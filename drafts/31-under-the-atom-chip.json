@@ -75,7 +75,7 @@
           "סימן הפאזה הנמדדת תלוי באיזה תיאור משתמשים, והפרסים עוקבים אחר קוסינוס, הנותן אותה ספירת אטומים לפאזה ולהיפוכה."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [
         {
@@ -83,7 +83,8 @@
           "message": "Paragraph 5 has Latin text (arXiv), check how it renders right to left."
         }
       ],
-      "at": 1796204561
+      "at": 1796204561,
+      "approved_at": 1796204771
     }
   },
   "order": 31,
