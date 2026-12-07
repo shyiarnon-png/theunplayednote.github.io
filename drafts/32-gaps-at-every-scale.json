@@ -1,32 +1,5 @@
 {
   "languages": {
-    "fr": {
-      "edition": {
-        "slug": "des-lacunes-a-chaque-echelle",
-        "title": "Des lacunes à chaque échelle.",
-        "subtitle": "Si une onde quantique peut être retenue dans une région d'une surface courbe.",
-        "lede": "Dans un article paru dans les Annals of Mathematics en 2025 et mis en avant par Quanta Magazine en août 2026, Alex Cohen, alors doctorant au MIT et désormais à New York…",
-        "source": "Source: A. Cohen, \"Fractal uncertainty in higher dimensions,\" Annals of Mathematics 202(1), 2025, 265–307; open-access version at arXiv:2305.05022.",
-        "tag": "Monde juif",
-        "news": {
-          "source": "Source: A. Cohen, \"Fractal uncertainty in higher dimensions,\" Annals of Mathematics 202(1), 2025, 265–307; open-access version at arXiv:2305.05022.",
-          "text": "Dans un article paru dans les Annals of Mathematics en 2025 et mis en avant par Quanta Magazine en août 2026, Alex Cohen, alors doctorant au MIT et désormais à New York University, a prouvé un principe d'incertitude fractal en deux dimensions et plus, étendant un résultat unidimensionnel de Jean Bourgain et Semyon Dyatlov."
-        },
-        "body": [
-          "Dans un flipper à trois bumpers ronds, la plupart des billes s'échappent après quelques rebonds. Une bille lancée juste comme il faut peut rebondir parmi les bumpers pour toujours, et les traces de ses impacts forment une poussière fractale, pleine de lacunes à chaque échelle de grossissement.",
-          "Le mathématicien Semyon Dyatlov a demandé si une onde quantique pouvait faire ce que cette bille fait et rester concentrée sur les trajectoires piégées. La question se ramène à un principe d'incertitude. Une onde peut se décrire par l'endroit où elle siège dans l'espace ou par les fréquences qui la composent, et le principe dont Dyatlov avait besoin dit qu'aucune onde ne peut siéger près d'un ensemble fractal dans l'espace tandis que ses fréquences siègent près d'un ensemble fractal aussi.",
-          "En 2016 il l'a prouvé en une dimension avec Jean Bourgain. Un an plus tard Dyatlov et Long Jin ont utilisé ce résultat sur une surface hyperbolique fermée, une surface recourbée comme une selle en chaque point, sans bord et sans issue. Une onde sur une telle surface, ont-ils montré, ne peut jamais rester piégée dans une région quelconque, et s'étend jusqu'à atteindre chaque partie.",
-          "Les dimensions supérieures ont résisté. Une rencontre que Dyatlov et Bourgain ont organisée dans le New Jersey à l'automne 2016 s'est achevée, a dit le mathématicien Frédéric Naud à Quanta Magazine, sans que personne ne croie vraiment que ce fût possible. Bourgain est mort à la fin de 2018, après avoir partagé des notes inédites sur une autre approche avec Dyatlov, qui les a transmises à Alex Cohen, doctorant au MIT dont les propres outils n'étaient nulle part proches. Cohen a appris plus tard que la stratégie était déjà connue, d'un théorème de Beurling et Malliavin des années 1960.",
-          "Cohen a mis en ligne sa preuve en mai 2023, et elle est parue dans les Annals of Mathematics en 2025. En deux dimensions et plus, le principe exige une condition que la droite n'exigeait pas : chaque droite tracée à travers l'ensemble des fréquences doit traverser beaucoup de ses lacunes. La condition ne peut pas être abandonnée. Une onde peut siéger le long d'une seule droite dans l'espace tandis que ses fréquences siègent le long de la droite perpendiculaire, et les deux ensembles, bien que minces, n'ont pas de lacunes le long d'eux-mêmes.",
-          "Elena Kim et Nicholas Miller ont depuis utilisé le théorème de Cohen sur des espaces hyperboliques fermés de trois dimensions et plus. Là une onde doit au moins remplir toute une surface coupant l'espace en ligne droite, et sur les nombreux espaces tridimensionnels qui ne contiennent aucune telle surface, elle atteint chaque partie."
-        ]
-      },
-      "approved": true,
-      "provider": "xai",
-      "findings": [],
-      "at": 1796630407,
-      "approved_at": 1796630557
-    },
     "es": {
       "edition": {
         "slug": "huecos-a-todas-las-escalas",
