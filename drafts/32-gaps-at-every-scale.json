@@ -1,37 +1,5 @@
 {
   "languages": {
-    "es": {
-      "edition": {
-        "slug": "huecos-a-todas-las-escalas",
-        "title": "Huecos a todas las escalas.",
-        "subtitle": "Si una onda cuántica puede mantenerse en una región de una superficie curva.",
-        "lede": "En un artículo publicado en los Annals of Mathematics en 2025 y destacado por Quanta Magazine en agosto de 2026, Alex Cohen, entonces estudiante de doctorado en el MIT y ahora en…",
-        "source": "Source: A. Cohen, \"Fractal uncertainty in higher dimensions,\" Annals of Mathematics 202(1), 2025, 265–307; open-access version at arXiv:2305.05022.",
-        "tag": "Mundo judío",
-        "news": {
-          "source": "Source: A. Cohen, \"Fractal uncertainty in higher dimensions,\" Annals of Mathematics 202(1), 2025, 265–307; open-access version at arXiv:2305.05022.",
-          "text": "En un artículo publicado en los Annals of Mathematics en 2025 y destacado por Quanta Magazine en agosto de 2026, Alex Cohen, entonces estudiante de doctorado en el MIT y ahora en la Universidad de Nueva York, demostró un principio de incertidumbre fractal en dos y más dimensiones, extendiendo un resultado unidimensional de Jean Bourgain y Semyon Dyatlov."
-        },
-        "body": [
-          "****\nEn una máquina de pinball con tres bumpers redondos, la mayoría de las bolas escapan tras unos pocos rebotes. Una bola lanzada justo de la manera correcta puede rebotar entre los bumpers para siempre, y las marcas de sus impactos forman un polvo fractal, lleno de huecos a todas las escalas de ampliación.",
-          "El matemático Semyon Dyatlov preguntó si una onda cuántica podía hacer lo que hace esa bola y permanecer concentrada en las trayectorias atrapadas. La pregunta se reduce a un principio de incertidumbre. Una onda puede describirse por dónde se sitúa en el espacio o por las frecuencias que la componen, y el principio que Dyatlov necesitaba dice que ninguna onda puede situarse cerca de un conjunto fractal en el espacio mientras sus frecuencias se sitúan cerca de un conjunto fractal también.",
-          "En 2016 lo demostró en una dimensión con Jean Bourgain. Un año después Dyatlov y Long Jin usaron ese resultado en una superficie hiperbólica cerrada, una superficie curvada como una silla de montar en cada punto, sin borde y sin salida. Una onda en tal superficie, mostraron, nunca puede permanecer atrapada en ninguna región de ella, y se extiende hasta alcanzar cada parte.",
-          "Las dimensiones superiores se resistieron. Una reunión que Dyatlov y Bourgain organizaron en Nueva Jersey en el otoño de 2016 terminó, dijo el matemático Frédéric Naud a Quanta Magazine, con nadie creyendo realmente que pudiera hacerse. Bourgain murió a finales de 2018, después de compartir notas inéditas sobre otro enfoque con Dyatlov, quien las pasó a Alex Cohen, un estudiante de doctorado en el MIT cuyas propias herramientas no habían llegado ni de lejos. Cohen supo después que la estrategia ya se conocía, de un teorema de Beurling y Malliavin de los años sesenta.",
-          "Cohen publicó su demostración en mayo de 2023, y apareció en los Annals of Mathematics en 2025. En dos dimensiones y más, el principio necesita una condición que la recta no tenía: cada recta trazada a través del conjunto de frecuencias tiene que cruzar muchos de sus huecos. La condición no puede omitirse. Una onda puede situarse a lo largo de una sola recta en el espacio mientras sus frecuencias se sitúan a lo largo de la recta perpendicular, y ambos conjuntos, aunque delgados, no tienen huecos a lo largo de sí mismos.",
-          "Elena Kim y Nicholas Miller han usado desde entonces el teorema de Cohen en espacios hiperbólicos cerrados de tres y más dimensiones. Allí una onda debe al menos llenar toda una superficie que corta el espacio en línea recta, y en los muchos tridimensionales que no contienen tal superficie, alcanza cada parte."
-        ]
-      },
-      "approved": true,
-      "provider": "xai",
-      "findings": [
-        {
-          "severity": "error",
-          "message": "Paragraph 1 contains markup."
-        }
-      ],
-      "at": 1796630434,
-      "approved_at": 1796630577
-    },
     "he": {
       "edition": {
         "slug": "gaps-at-every-scale",
