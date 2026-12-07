@@ -52,7 +52,7 @@
           "אלנה קים וניקולס מילר השתמשו מאז במשפט של כהן על מרחבים היפרבוליים סגורים של שלושה ממדים ויותר. שם גל חייב לפחות למלא משטח שלם החותך ישר דרך המרחב, ועל הרבים התלת-ממדיים שאינם מכילים משטח כזה, הוא מגיע לכל חלק."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [
         {
@@ -64,7 +64,8 @@
           "message": "Paragraph 5 has Latin text (Annals, of, Mathematics), check how it renders right to left."
         }
       ],
-      "at": 1796630468
+      "at": 1796630468,
+      "approved_at": 1796630574
     }
   }
 }
