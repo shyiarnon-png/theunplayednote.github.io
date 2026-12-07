@@ -21,10 +21,11 @@
           "Elena Kim et Nicholas Miller ont depuis utilisé le théorème de Cohen sur des espaces hyperboliques fermés de trois dimensions et plus. Là une onde doit au moins remplir toute une surface coupant l'espace en ligne droite, et sur les nombreux espaces tridimensionnels qui ne contiennent aucune telle surface, elle atteint chaque partie."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [],
-      "at": 1796630407
+      "at": 1796630407,
+      "approved_at": 1796630557
     },
     "es": {
       "edition": {
