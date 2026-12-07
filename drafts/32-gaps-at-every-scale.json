@@ -21,7 +21,7 @@
           "Elena Kim y Nicholas Miller han usado desde entonces el teorema de Cohen en espacios hiperbólicos cerrados de tres y más dimensiones. Allí una onda debe al menos llenar toda una superficie que corta el espacio en línea recta, y en los muchos tridimensionales que no contienen tal superficie, alcanza cada parte."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [
         {
@@ -29,7 +29,8 @@
           "message": "Paragraph 1 contains markup."
         }
       ],
-      "at": 1796630434
+      "at": 1796630434,
+      "approved_at": 1796630577
     },
     "he": {
       "edition": {
