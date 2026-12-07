@@ -1031,6 +1031,13 @@
   <url>
     <loc>https://theunplayednote.com/en/gaps-at-every-scale/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/gaps-at-every-scale/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/des-lacunes-a-chaque-echelle/"/>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://theunplayednote.com/fr/des-lacunes-a-chaque-echelle/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/gaps-at-every-scale/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/des-lacunes-a-chaque-echelle/"/>
     <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>
