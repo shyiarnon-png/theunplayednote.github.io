@@ -1033,6 +1033,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/gaps-at-every-scale/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/des-lacunes-a-chaque-echelle/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://theunplayednote.com/es/huecos-a-todas-las-escalas/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://theunplayednote.com/he/gaps-at-every-scale/"/>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
@@ -1040,6 +1041,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/gaps-at-every-scale/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/des-lacunes-a-chaque-echelle/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://theunplayednote.com/es/huecos-a-todas-las-escalas/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://theunplayednote.com/he/gaps-at-every-scale/"/>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
@@ -1047,6 +1049,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/gaps-at-every-scale/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/des-lacunes-a-chaque-echelle/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://theunplayednote.com/es/huecos-a-todas-las-escalas/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://theunplayednote.com/he/gaps-at-every-scale/"/>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://theunplayednote.com/he/gaps-at-every-scale/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/gaps-at-every-scale/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/des-lacunes-a-chaque-echelle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://theunplayednote.com/es/huecos-a-todas-las-escalas/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://theunplayednote.com/he/gaps-at-every-scale/"/>
     <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>
