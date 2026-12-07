@@ -1,0 +1,32 @@
+{
+  "languages": {
+    "en": {
+      "edition": {
+        "slug": "gaps-at-every-scale",
+        "title": "Gaps at every scale",
+        "subtitle": "Whether a quantum wave can be kept in one region of a curved surface.",
+        "lede": "In a paper published in the Annals of Mathematics in 2025 and featured by Quanta Magazine in August 2026, Alex Cohen, then a doctoral student at MIT and now at New York…",
+        "source": "Source: A. Cohen, \"Fractal uncertainty in higher dimensions,\" Annals of Mathematics 202(1), 2025, 265–307; open-access version at arXiv:2305.05022.",
+        "tag": "Jewish World",
+        "news": {
+          "source": "Source: A. Cohen, \"Fractal uncertainty in higher dimensions,\" Annals of Mathematics 202(1), 2025, 265–307; open-access version at arXiv:2305.05022.",
+          "text": "In a paper published in the Annals of Mathematics in 2025 and featured by Quanta Magazine in August 2026, Alex Cohen, then a doctoral student at MIT and now at New York University, proved a fractal uncertainty principle in two and more dimensions, extending a one-dimensional result of Jean Bourgain and Semyon Dyatlov."
+        },
+        "body": [
+          "****\nIn a pinball machine with three round bumpers, most balls escape after a few bounces. A ball launched just right can bounce among the bumpers forever, and the marks of its impacts form a fractal dust, full of gaps at every scale of magnification.",
+          "The mathematician Semyon Dyatlov asked whether a quantum wave could do what that ball does and stay concentrated on the trapped paths. The question comes down to an uncertainty principle. A wave can be described by where it sits in space or by the frequencies that make it up, and the principle Dyatlov needed says that no wave can sit close to a fractal set in space while its frequencies sit close to a fractal set as well.",
+          "In 2016 he proved it in one dimension with Jean Bourgain. A year later Dyatlov and Long Jin used that result on a closed hyperbolic surface, a surface curved like a saddle at every point, with no edge and no way out. A wave on such a surface, they showed, can never stay trapped in any region of it, and extends until it reaches every part.",
+          "Higher dimensions resisted. A meeting Dyatlov and Bourgain organized in New Jersey in the fall of 2016 ended, the mathematician Frédéric Naud told Quanta Magazine, with no one really believing it could be done. Bourgain died at the end of 2018, after sharing unpublished notes on another approach with Dyatlov, who passed them on to Alex Cohen, a doctoral student at MIT whose own tools had come nowhere close. Cohen later learned that the strategy was already known, from a theorem of Beurling and Malliavin from the 1960s.",
+          "Cohen posted his proof in May 2023, and it appeared in the Annals of Mathematics in 2025. In two dimensions and more, the principle needs a condition the line did not: every straight line drawn through the set of frequencies has to cross many of its gaps. The condition cannot be dropped. A wave can sit along a single line in space while its frequencies sit along the perpendicular line, and both sets, though thin, have no gaps along themselves.",
+          "Elena Kim and Nicholas Miller have since used Cohen's theorem on closed hyperbolic spaces of three and more dimensions. There a wave must at least fill a whole surface cutting straight through the space, and on the many three-dimensional ones that contain no such surface, it reaches every part."
+        ]
+      },
+      "approved": true,
+      "provider": "author",
+      "findings": [],
+      "at": 1796630370
+    }
+  },
+  "order": 32,
+  "published": "2026-12-07"
+}
