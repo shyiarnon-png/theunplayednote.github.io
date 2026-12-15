@@ -1,31 +1,5 @@
 {
   "languages": {
-    "es": {
-      "edition": {
-        "slug": "una-lamina-de-nitruro-de-boro",
-        "title": "Una lámina de nitruro de boro.",
-        "subtitle": "Los puntos de una onda de luz donde la onda es cero, seguidos fotograma a fotograma.",
-        "lede": "En un artículo publicado en Nature en marzo de 2026, un equipo dirigido por Ido Kaminer en el Technion–Israel Institute of Technology, con colegas en la Universidad Bar-Ilan y en…",
-        "source": "Source: T. Bucher, A. Gorlach et al., \"Superluminal correlations in ensembles of optical phase singularities,\" Nature 651, 920–926 (2026); preprint at arXiv:2509.17675.",
-        "tag": "Mundo judío",
-        "news": {
-          "source": "Source: T. Bucher, A. Gorlach et al., \"Superluminal correlations in ensembles of optical phase singularities,\" Nature 651, 920–926 (2026); preprint at arXiv:2509.17675.",
-          "text": "En un artículo publicado en Nature en marzo de 2026, un equipo dirigido por Ido Kaminer en el Technion–Israel Institute of Technology, con colegas en la Universidad Bar-Ilan y en Europa y Estados Unidos, midió de forma directa las posiciones y velocidades de conjuntos de singularidades de fase ópticas, los puntos donde la amplitud de una onda de luz cae a cero, en membranas de nitruro de boro hexagonal."
-        },
-        "body": [
-          "Donde las crestas y los valles de una onda se encuentran de la manera correcta, su amplitud cae a cero en un solo punto, y la fase de la onda allí no tiene valor alguno. Cada uno de esos puntos lleva una carga de más uno o menos uno. En 1974 John Nye y Michael Berry los describieron como dislocaciones en un tren de ondas, y en 2000 Berry y Mark Dennis calcularon lo rápido que debían moverse en una onda hecha de partes aleatorias.",
-          "Por su espaciado, estos puntos parecen partículas. Aparecen y desaparecen solo en pares de carga opuesta, y las distancias entre ellos siguen el patrón de las moléculas en un líquido. Su movimiento como conjunto, el modo en que posición y velocidad varían juntas, nunca había sido medido.",
-          "El equipo dirigido por Ido Kaminer en el Technion lo midió en membranas de nitruro de boro hexagonal, donde la luz viaja ligada a vibraciones del cristal, más de cien veces más lenta que en el vacío. Un microscopio electrónico ultrarrápido, combinado con una técnica de interferencia, registró la onda con una resolución de 20 nanómetros y 3 femtosegundos. A partir de esos registros los investigadores reconstruyeron la amplitud y la fase completas, ensamblaron una película alineada en el tiempo y siguieron los puntos fotograma a fotograma. La película tiene 285 fotogramas resueltos en fase, cada uno construido a partir de 15 mediciones espaciadas menos de un ciclo de la onda.",
-          "La distribución de las velocidades de los puntos mostró una cola pesada que las partículas no producirían, la que Berry y Dennis habían calculado en 2000. Justo antes de que dos puntos de carga opuesta se encuentren y se aniquilen, aceleran hacia velocidades que los autores llaman formalmente divergentes. En el nitruro de boro, el 29 por ciento de los puntos se movió más rápido que la luz en el vacío, frente al 0,4 por ciento esperado en el espacio libre. Los autores describen estas velocidades aparentes superlumínicas como «paradójicamente amplificadas por la velocidad de grupo lenta» de la onda que las transporta. Los puntos no tienen masa y no transportan ni energía ni información, y la relatividad queda intacta.",
-          "Las membranas habían sido hechas para otro propósito. Hanan Herzig Sheinfux, ahora en la Universidad Bar-Ilan, fabricó cavidades de alta calidad de nitruro de boro mientras trabajaba en el grupo de Frank Koppens en Barcelona, y el equipo se dispuso a estudiar cómo interactúan la luz y la materia en su interior. Una muestra, dijo Tomer Bucher a Physics World, se consideró al principio una cavidad mala. En sus datos brutos, Arthur Niedermayr advirtió patrones que parecían varios de estos puntos en movimiento."
-        ]
-      },
-      "approved": true,
-      "provider": "xai",
-      "findings": [],
-      "at": 1797300319,
-      "approved_at": 1797300383
-    },
     "he": {
       "edition": {
         "slug": "a-flake-of-boron-nitride",
