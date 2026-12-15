@@ -1063,6 +1063,13 @@
   <url>
     <loc>https://theunplayednote.com/en/a-flake-of-boron-nitride/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/a-flake-of-boron-nitride/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/un-flocon-de-nitrure-de-bore/"/>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://theunplayednote.com/fr/un-flocon-de-nitrure-de-bore/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/a-flake-of-boron-nitride/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/un-flocon-de-nitrure-de-bore/"/>
     <lastmod>2026-12-15</lastmod>
   </url>
 </urlset>
