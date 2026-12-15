@@ -20,7 +20,7 @@
           "Les membranes avaient été faites pour un autre usage. Hanan Herzig Sheinfux, aujourd'hui à l'université Bar-Ilan, a fabriqué des cavités de haute qualité en nitrure de bore pendant qu'il travaillait dans le groupe de Frank Koppens à Barcelone, et l'équipe s'est mise à étudier comment lumière et matière interagissent à l'intérieur. Un échantillon, a dit Tomer Bucher à Physics World, a d'abord été considéré comme une mauvaise cavité. Dans ses données brutes, Arthur Niedermayr a remarqué des motifs qui ressemblaient à plusieurs de ces points en mouvement."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [
         {
@@ -28,7 +28,8 @@
           "message": "News source no longer contains 'Source: T. Bucher, A. Gorlach et al., \"Superluminal correlations in ensembles of optical phase singularities,\" Nature 651, 920–926 (2026); preprint at arXiv:2509.17675.'."
         }
       ],
-      "at": 1797300294
+      "at": 1797300294,
+      "approved_at": 1797300366
     },
     "es": {
       "edition": {
