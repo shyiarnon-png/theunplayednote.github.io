@@ -1,0 +1,34 @@
+{
+  "languages": {
+    "fr": {
+      "edition": {
+        "slug": "un-flocon-de-nitrure-de-bore",
+        "title": "Un flocon de nitrure de bore.",
+        "subtitle": "Les points d'une onde lumineuse où l'onde est nulle, suivis image par image.",
+        "lede": "Dans un article publié dans Nature en mars 2026, une équipe dirigée par Ido Kaminer au Technion–Israel Institute of Technology, avec des collègues à l'université Bar-Ilan et en…",
+        "source": "Source: T. Bucher, A. Gorlach et al., « Superluminal correlations in ensembles of optical phase singularities », Nature 651, 920–926 (2026) ; preprint at arXiv:2509.17675.",
+        "tag": "Monde juif",
+        "news": {
+          "source": "Source: T. Bucher, A. Gorlach et al., « Superluminal correlations in ensembles of optical phase singularities », Nature 651, 920–926 (2026) ; preprint at arXiv:2509.17675.",
+          "text": "Dans un article publié dans Nature en mars 2026, une équipe dirigée par Ido Kaminer au Technion–Israel Institute of Technology, avec des collègues à l'université Bar-Ilan et en Europe et aux États-Unis, a mesuré directement les positions et les vitesses d'ensembles de singularités de phase optique, les points où l'amplitude d'une onde lumineuse tombe à zéro, dans des membranes de nitrure de bore hexagonal."
+        },
+        "body": [
+          "Là où les crêtes et les creux d'une onde se rencontrent de la bonne façon, son amplitude tombe à zéro en un seul point, et la phase de l'onde n'y a aucune valeur. Chaque tel point porte une charge de plus un ou de moins un. En 1974 John Nye et Michael Berry les ont décrits comme des dislocations dans un train d'ondes, et en 2000 Berry et Mark Dennis ont calculé à quelle vitesse ils devraient se déplacer dans une onde faite de parties aléatoires.",
+          "Par leur espacement, ces points ressemblent à des particules. Ils n'apparaissent et ne disparaissent que par paires de charge opposée, et les distances entre eux suivent le motif des molécules dans un liquide. Leur mouvement en ensemble, la façon dont position et vitesse varient ensemble, n'avait jamais été mesuré.",
+          "L'équipe dirigée par Ido Kaminer au Technion l'a mesuré dans des membranes de nitrure de bore hexagonal, où la lumière voyage liée aux vibrations du cristal, plus de cent fois plus lente que dans le vide. Un microscope électronique ultra-rapide, combiné à une technique d'interférence, a enregistré l'onde avec une résolution de 20 nanomètres et 3 femtosecondes. À partir de ces enregistrements les chercheurs ont reconstruit l'amplitude et la phase entières, assemblé un film aligné dans le temps, et suivi les points image par image. Le film a 285 images résolues en phase, chacune construite à partir de 15 mesures espacées de moins d'un cycle de l'onde.",
+          "La distribution des vitesses des points a montré une queue lourde que des particules ne produiraient pas, celle que Berry et Dennis avaient calculée en 2000. Juste avant que deux points de charge opposée se rencontrent et s'annihilent, ils accélèrent vers des vitesses que les auteurs appellent formellement divergentes. Dans le nitrure de bore, 29 pour cent des points se sont déplacés plus vite que la lumière dans le vide, contre 0,4 pour cent attendu dans l'espace libre. Les auteurs décrivent ces vitesses superluminales apparentes comme « paradoxalement amplifiées par la vitesse de groupe lente » de l'onde qui les porte. Les points n'ont pas de masse et ne portent ni énergie ni information, et la relativité reste intacte.",
+          "Les membranes avaient été faites pour un autre usage. Hanan Herzig Sheinfux, aujourd'hui à l'université Bar-Ilan, a fabriqué des cavités de haute qualité en nitrure de bore pendant qu'il travaillait dans le groupe de Frank Koppens à Barcelone, et l'équipe s'est mise à étudier comment lumière et matière interagissent à l'intérieur. Un échantillon, a dit Tomer Bucher à Physics World, a d'abord été considéré comme une mauvaise cavité. Dans ses données brutes, Arthur Niedermayr a remarqué des motifs qui ressemblaient à plusieurs de ces points en mouvement."
+        ]
+      },
+      "approved": false,
+      "provider": "xai",
+      "findings": [
+        {
+          "severity": "warning",
+          "message": "News source no longer contains 'Source: T. Bucher, A. Gorlach et al., \"Superluminal correlations in ensembles of optical phase singularities,\" Nature 651, 920–926 (2026); preprint at arXiv:2509.17675.'."
+        }
+      ],
+      "at": 1797300294
+    }
+  }
+}
