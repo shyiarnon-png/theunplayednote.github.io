@@ -1,33 +1,5 @@
 {
   "languages": {
-    "es": {
-      "edition": {
-        "slug": "puntos-en-un-parche-de-tambor",
-        "title": "Puntos en un parche de tambor",
-        "subtitle": "Lo que una cámara en el Instituto Weizmann lee en cien puntos láser sobre un objeto ordinario.",
-        "lede": "En la conferencia CVPR 2026, los investigadores Shai Bagon, Matan Kichler y Mark Sheinin del Instituto Weizmann de Ciencia presentaron un método que recupera música tocada en una…",
-        "source": "Source: S. Bagon, M. Kichler and M. Sheinin, \"Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations,\" CVPR 2026; preprint at arXiv:2604.26678.",
-        "tag": "Mundo judío",
-        "news": {
-          "source": "Source: S. Bagon, M. Kichler and M. Sheinin, \"Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations,\" CVPR 2026; preprint at arXiv:2604.26678.",
-          "text": "En la conferencia CVPR 2026, los investigadores Shai Bagon, Matan Kichler y Mark Sheinin del Instituto Weizmann de Ciencia presentaron un método que recupera música tocada en una habitación a partir de las vibraciones de objetos ordinarios, grabadas en una cuadrícula de puntos láser por una cámara de alta velocidad."
-        },
-        "body": [
-          "En 1966 el matemático Mark Kac preguntó si se puede oír la forma de un tambor. En 2026 un equipo del Instituto Weizmann de Ciencia tomó prestada su frase para el título de su artículo, «Hearing the Room Through the Shape of the Drum», y trabajó desde el otro lado, usando el modo en que un objeto vibra para recuperar el sonido que lo puso a vibrar.",
-          "La idea de escuchar las superficies es más antigua que el artículo. En 2009 Zeev Zalevsky y colegas de la Universidad Bar-Ilan captaron voces y latidos a distancia a partir del speckle láser, el patrón granulado que un láser produce sobre una superficie, y en 2014 un grupo del MIT recuperó habla inteligible a partir de vídeo de alta velocidad de una bolsa de patatas. El laboratorio de Mark Sheinin en Weizmann ha construido desde entonces cámaras que siguen vibraciones minúsculas en muchos puntos a la vez. Los objetos rígidos seguían siendo el caso difícil.",
-          "Para el trabajo nuevo, Shai Bagon, Matan Kichler y Sheinin dividieron un haz láser en una cuadrícula de diez por diez puntos sobre el objeto y lo filmaron desde unos medio metro de distancia, leyendo solo los píxeles donde caían los puntos. Ese truco permitió a la cámara funcionar a 22.000 fotogramas por segundo; el instituto dice que el hardware había sido diseñado para unos 2.000. La música sonaba desde un altavoz en la habitación a un volumen moderado o bajo.",
-          "Un solo punto da una señal ruidosa, coloreada por las propias resonancias del objeto. Promediar los cien puntos no da mejor resultado, porque los puntos de un mismo objeto no se mueven juntos a cada frecuencia. En un ejemplo del artículo, sobre un parche de tambor, dos puntos oscilan uno contra el otro a 198 hercios y uno con el otro a 411 hercios, y promediarlos debilita el 198.",
-          "Así que el algoritmo primero estima, a partir de la respuesta del objeto a una palmada, las frecuencias a las que el objeto vibra, y calcula cómo cada una de esas vibraciones mueve cada punto. Luego ejecuta ese modelo hacia atrás para hallar el sonido que impulsó el objeto.",
-          "En una estimación automatizada de calidad percibida, sobre cinco, el método promedió alrededor de 2, frente a aproximadamente 1,5 de los otros. En tres objetos, el tambor entre ellos, otro método lo hizo mejor. Los autores describen su modelo como uno lineal simplificado, y los objetos blandos, que vibran sobre todo a frecuencias bajas, tiraron de los resultados hacia abajo.",
-          "Los objetos de la prueba incluían un cubo de basura, una carpeta de anillas, un plato y un bloque de yoga. «Funcionaba mejor con objetos que se pueden golpear que con objetos blandos», dijo Sheinin."
-        ]
-      },
-      "approved": true,
-      "provider": "xai",
-      "findings": [],
-      "at": 1797843192,
-      "approved_at": 1797843350
-    },
     "he": {
       "edition": {
         "slug": "points-on-a-drumhead",
