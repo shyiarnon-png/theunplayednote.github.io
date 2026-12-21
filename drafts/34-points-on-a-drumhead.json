@@ -22,7 +22,7 @@
           "Les objets du test comprenaient une poubelle, un classeur à anneaux, une assiette et un bloc de yoga. « Ça marchait mieux avec les objets qu'on peut tapoter qu'avec les objets mous », a dit Sheinin."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [
         {
@@ -30,7 +30,8 @@
           "message": "News source no longer contains 'Source: S. Bagon, M. Kichler and M. Sheinin, \"Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations,\" CVPR 2026; preprint at arXiv:2604.26678.'."
         }
       ],
-      "at": 1797843172
+      "at": 1797843172,
+      "approved_at": 1797843347
     },
     "es": {
       "edition": {
