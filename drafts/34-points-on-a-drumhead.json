@@ -55,10 +55,11 @@
           "Los objetos de la prueba incluían un cubo de basura, una carpeta de anillas, un plato y un bloque de yoga. «Funcionaba mejor con objetos que se pueden golpear que con objetos blandos», dijo Sheinin."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [],
-      "at": 1797843192
+      "at": 1797843192,
+      "approved_at": 1797843350
     },
     "he": {
       "edition": {
