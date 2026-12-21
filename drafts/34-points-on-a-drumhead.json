@@ -83,7 +83,7 @@
           "החפצים במבחן כללו פח אשפה, קלסר טבעות, צלחת ובלוק יוגה. ״זה עבד טוב יותר עם חפצים שאפשר להקיש עליהם מאשר עם חפצים רכים,״ אמר שיינין."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [
         {
@@ -99,7 +99,8 @@
           "message": "Paragraph 2 has Latin text (MIT), check how it renders right to left."
         }
       ],
-      "at": 1797843217
+      "at": 1797843217,
+      "approved_at": 1797843353
     }
   }
 }
