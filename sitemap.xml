@@ -1095,6 +1095,13 @@
   <url>
     <loc>https://theunplayednote.com/en/points-on-a-drumhead/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/points-on-a-drumhead/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/des-points-sur-une-peau-de-tambour/"/>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://theunplayednote.com/fr/des-points-sur-une-peau-de-tambour/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/points-on-a-drumhead/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/des-points-sur-une-peau-de-tambour/"/>
     <lastmod>2026-12-21</lastmod>
   </url>
 </urlset>
