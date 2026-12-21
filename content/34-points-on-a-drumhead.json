@@ -1,0 +1,27 @@
+{
+  "order": 34,
+  "published": "2026-12-21",
+  "editions": {
+    "en": {
+      "slug": "points-on-a-drumhead",
+      "title": "Points on a drumhead",
+      "subtitle": "What a camera at the Weizmann Institute reads in a hundred laser points on an ordinary object.",
+      "lede": "At the CVPR 2026 conference, researchers Shai Bagon, Matan Kichler and Mark Sheinin of the Weizmann Institute of Science presented a method that recovers music played in a room…",
+      "source": "Source: S. Bagon, M. Kichler and M. Sheinin, \"Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations,\" CVPR 2026; preprint at arXiv:2604.26678.",
+      "tag": "Jewish World",
+      "news": {
+        "source": "Source: S. Bagon, M. Kichler and M. Sheinin, \"Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations,\" CVPR 2026; preprint at arXiv:2604.26678.",
+        "text": "At the CVPR 2026 conference, researchers Shai Bagon, Matan Kichler and Mark Sheinin of the Weizmann Institute of Science presented a method that recovers music played in a room from the vibrations of ordinary objects, recorded at a grid of laser points by a high-speed camera."
+      },
+      "body": [
+        "In 1966 the mathematician Mark Kac asked whether one can hear the shape of a drum. In 2026 a team at the Weizmann Institute of Science borrowed his phrase for the title of its paper, \"Hearing the Room Through the Shape of the Drum,\" and worked from the other side, using the way an object vibrates to recover the sound that set it vibrating.",
+        "The idea of listening to surfaces is older than the paper. In 2009 Zeev Zalevsky and colleagues at Bar-Ilan University picked up voices and heartbeats at a distance from laser speckle, the grainy pattern a laser makes on a surface, and in 2014 a group at MIT recovered intelligible speech from high-speed video of a bag of chips. Mark Sheinin's laboratory at Weizmann has since built cameras that follow tiny vibrations at many points at once. Rigid objects remained the difficult case.",
+        "For the new work, Shai Bagon, Matan Kichler and Sheinin split a laser beam into a grid of ten by ten points on the object and filmed it from about half a meter away, reading only the pixels where the points fell. That trick let the camera run at 22,000 frames per second; the institute says the hardware had been designed for about 2,000. Music played from a loudspeaker in the room at a moderate or low volume.",
+        "A single point gives a noisy signal, colored by the object's own resonances. Averaging all hundred points does no better, because the points of one object do not move together at every frequency. In one example from the paper, on a drumhead, two points swing against each other at 198 hertz and with each other at 411 hertz, and averaging them weakens the 198.",
+        "So the algorithm first estimates, from the object's response to a hand clap, the frequencies at which the object vibrates, and works out how each of those vibrations moves each point. It then runs that model backward to find the sound that drove the object.",
+        "On an automated estimate of perceived quality, out of five, the method averaged about 2, against roughly 1.5 for the others. On three objects, the drum among them, another method did better. The authors describe their model as a simplified linear one, and soft objects, which vibrate mostly at low frequencies, pulled the results down.",
+        "The objects in the test included a trash can, a ring binder, a plate and a yoga block. \"It worked better with objects you can tap on than with soft objects,\" Sheinin said."
+      ]
+    }
+  }
+}

@@ -510,6 +510,13 @@
 
     <div class="articles" id="article-list">
     <!-- build:list -->
+    <a class="article-entry" href="/en/points-on-a-drumhead/" onclick="return handleArticleClick(event, 34)">
+      <div class="article-source">Jewish World &nbsp;&middot;&nbsp; Source: S. Bagon, M. Kichler and M. Sheinin, "Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations," CVPR 2026; preprint at arXiv:2604.26678.</div>
+      <h2 class="article-title">Points on a drumhead</h2>
+      <p class="article-subtitle">What a camera at the Weizmann Institute reads in a hundred laser points on an ordinary object.</p>
+      <p class="article-lede">At the CVPR 2026 conference, researchers Shai Bagon, Matan Kichler and Mark Sheinin of the Weizmann Institute of Science presented a method that recovers music played in a room…</p>
+      <span class="read-more">Read</span>
+    </a>
     <a class="article-entry" href="/en/a-flake-of-boron-nitride/" onclick="return handleArticleClick(event, 33)">
       <div class="article-source">Jewish World &nbsp;&middot;&nbsp; Source: T. Bucher, A. Gorlach et al., "Superluminal correlations in ensembles of optical phase singularities," Nature 651, 920–926 (2026); preprint at arXiv:2509.17675.</div>
       <h2 class="article-title">A flake of boron nitride</h2>
@@ -1446,6 +1453,26 @@ const articles = {
         "The distribution of the points' velocities showed a heavy tail that particles would not produce, the one Berry and Dennis had calculated in 2000. Just before two points of opposite charge meet and annihilate, they accelerate toward velocities the authors call formally divergent. In the boron nitride, 29 percent of the points moved faster than light in vacuum, against 0.4 percent expected in free space. The authors describe these apparent superluminal velocities as \"paradoxically amplified by the slow group velocity\" of the wave that carries them. The points have no mass and carry neither energy nor information, and relativity is left intact.",
         "The membranes had been made for another purpose. Hanan Herzig Sheinfux, now at Bar-Ilan University, fabricated high-quality cavities of boron nitride while working in Frank Koppens's group in Barcelona, and the team set out to study how light and matter interact inside them. One sample, Tomer Bucher told Physics World, was at first considered a bad cavity. In its raw data, Arthur Niedermayr noticed patterns that looked like several of these points in motion."
       ]
+    },
+    {
+      "source": "Source: S. Bagon, M. Kichler and M. Sheinin, \"Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations,\" CVPR 2026; preprint at arXiv:2604.26678.",
+      "tag": "Jewish World",
+      "title": "Points on a drumhead",
+      "subtitle": "What a camera at the Weizmann Institute reads in a hundred laser points on an ordinary object.",
+      "lede": "At the CVPR 2026 conference, researchers Shai Bagon, Matan Kichler and Mark Sheinin of the Weizmann Institute of Science presented a method that recovers music played in a room…",
+      "news": {
+        "source": "Source: S. Bagon, M. Kichler and M. Sheinin, \"Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations,\" CVPR 2026; preprint at arXiv:2604.26678.",
+        "text": "At the CVPR 2026 conference, researchers Shai Bagon, Matan Kichler and Mark Sheinin of the Weizmann Institute of Science presented a method that recovers music played in a room from the vibrations of ordinary objects, recorded at a grid of laser points by a high-speed camera."
+      },
+      "body": [
+        "In 1966 the mathematician Mark Kac asked whether one can hear the shape of a drum. In 2026 a team at the Weizmann Institute of Science borrowed his phrase for the title of its paper, \"Hearing the Room Through the Shape of the Drum,\" and worked from the other side, using the way an object vibrates to recover the sound that set it vibrating.",
+        "The idea of listening to surfaces is older than the paper. In 2009 Zeev Zalevsky and colleagues at Bar-Ilan University picked up voices and heartbeats at a distance from laser speckle, the grainy pattern a laser makes on a surface, and in 2014 a group at MIT recovered intelligible speech from high-speed video of a bag of chips. Mark Sheinin's laboratory at Weizmann has since built cameras that follow tiny vibrations at many points at once. Rigid objects remained the difficult case.",
+        "For the new work, Shai Bagon, Matan Kichler and Sheinin split a laser beam into a grid of ten by ten points on the object and filmed it from about half a meter away, reading only the pixels where the points fell. That trick let the camera run at 22,000 frames per second; the institute says the hardware had been designed for about 2,000. Music played from a loudspeaker in the room at a moderate or low volume.",
+        "A single point gives a noisy signal, colored by the object's own resonances. Averaging all hundred points does no better, because the points of one object do not move together at every frequency. In one example from the paper, on a drumhead, two points swing against each other at 198 hertz and with each other at 411 hertz, and averaging them weakens the 198.",
+        "So the algorithm first estimates, from the object's response to a hand clap, the frequencies at which the object vibrates, and works out how each of those vibrations moves each point. It then runs that model backward to find the sound that drove the object.",
+        "On an automated estimate of perceived quality, out of five, the method averaged about 2, against roughly 1.5 for the others. On three objects, the drum among them, another method did better. The authors describe their model as a simplified linear one, and soft objects, which vibrate mostly at low frequencies, pulled the results down.",
+        "The objects in the test included a trash can, a ring binder, a plate and a yoga block. \"It worked better with objects you can tap on than with soft objects,\" Sheinin said."
+      ]
     }
   ],
   "fr": [
@@ -2119,7 +2146,8 @@ const articles = {
         "La distribution des vitesses des points a montré une queue lourde que des particules ne produiraient pas, celle que Berry et Dennis avaient calculée en 2000. Juste avant que deux points de charge opposée se rencontrent et s'annihilent, ils accélèrent vers des vitesses que les auteurs appellent formellement divergentes. Dans le nitrure de bore, 29 pour cent des points se sont déplacés plus vite que la lumière dans le vide, contre 0,4 pour cent attendu dans l'espace libre. Les auteurs décrivent ces vitesses superluminales apparentes comme « paradoxalement amplifiées par la vitesse de groupe lente » de l'onde qui les porte. Les points n'ont pas de masse et ne portent ni énergie ni information, et la relativité reste intacte.",
         "Les membranes avaient été faites pour un autre usage. Hanan Herzig Sheinfux, aujourd'hui à l'université Bar-Ilan, a fabriqué des cavités de haute qualité en nitrure de bore pendant qu'il travaillait dans le groupe de Frank Koppens à Barcelone, et l'équipe s'est mise à étudier comment lumière et matière interagissent à l'intérieur. Un échantillon, a dit Tomer Bucher à Physics World, a d'abord été considéré comme une mauvaise cavité. Dans ses données brutes, Arthur Niedermayr a remarqué des motifs qui ressemblaient à plusieurs de ces points en mouvement."
       ]
-    }
+    },
+    null
   ],
   "es": [
     {
@@ -2792,7 +2820,8 @@ const articles = {
         "La distribución de las velocidades de los puntos mostró una cola pesada que las partículas no producirían, la que Berry y Dennis habían calculado en 2000. Justo antes de que dos puntos de carga opuesta se encuentren y se aniquilen, aceleran hacia velocidades que los autores llaman formalmente divergentes. En el nitruro de boro, el 29 por ciento de los puntos se movió más rápido que la luz en el vacío, frente al 0,4 por ciento esperado en el espacio libre. Los autores describen estas velocidades aparentes superlumínicas como «paradójicamente amplificadas por la velocidad de grupo lenta» de la onda que las transporta. Los puntos no tienen masa y no transportan ni energía ni información, y la relatividad queda intacta.",
         "Las membranas habían sido hechas para otro propósito. Hanan Herzig Sheinfux, ahora en la Universidad Bar-Ilan, fabricó cavidades de alta calidad de nitruro de boro mientras trabajaba en el grupo de Frank Koppens en Barcelona, y el equipo se dispuso a estudiar cómo interactúan la luz y la materia en su interior. Una muestra, dijo Tomer Bucher a Physics World, se consideró al principio una cavidad mala. En sus datos brutos, Arthur Niedermayr advirtió patrones que parecían varios de estos puntos en movimiento."
       ]
-    }
+    },
+    null
   ],
   "he": [
     {
@@ -3465,7 +3494,8 @@ const articles = {
         "התפלגות מהירויות הנקודות הציגה זנב כבד שחלקיקים לא היו מייצרים, זה שברי ודניס חישבו ב-2000. ממש לפני ששתי נקודות של מטען מנוגד נפגשות ומתכלות, הן מאיצות לעבר מהירויות שהמחברים מכנים פורמלית מתבדרות. בניטריד הבורון, 29 אחוז מהנקודות נעו מהר יותר מהאור בריק, מול 0.4 אחוז הצפויים במרחב חופשי. המחברים מתארים את המהירויות העל-אוריות לכאורה האלה כ״מוגברות באופן פרדוקסלי על ידי מהירות החבורה האיטית״ של הגל הנושא אותן. לנקודות אין מסה והן אינן נושאות לא אנרגיה ולא מידע, והיחסות נותרת שלמה.",
         "הממברנות יוצרו למטרה אחרת. חנן הרציג שיינפוקס, כיום באוניברסיטת בר-אילן, ייצר חללים באיכות גבוהה של ניטריד בורון בעת שעבד בקבוצתו של פרנק קופנס בברצלונה, והצוות יצא לחקור כיצד אור וחומר מקיימים אינטראקציה בתוכם. דגימה אחת, סיפר תומר בוכר ל-Physics World, נחשבה תחילה לחלל גרוע. בנתוניה הגולמיים הבחין ארתור נידרמאייר בתבניות שנראו כמו כמה מהנקודות האלה בתנועה."
       ]
-    }
+    },
+    null
   ]
 };
 /* /build:articles */
@@ -3513,7 +3543,8 @@ const articleSlugs = {
     "a-slice-of-octopus-brain",
     "under-the-atom-chip",
     "gaps-at-every-scale",
-    "a-flake-of-boron-nitride"
+    "a-flake-of-boron-nitride",
+    "points-on-a-drumhead"
   ],
   "fr": [
     "une-benediction-a-ete-frappee-elle-a-tenu",
@@ -3549,7 +3580,8 @@ const articleSlugs = {
     "une-tranche-de-cerveau-de-pieuvre",
     "sous-la-puce-atomique",
     "des-lacunes-a-chaque-echelle",
-    "un-flocon-de-nitrure-de-bore"
+    "un-flocon-de-nitrure-de-bore",
+    null
   ],
   "es": [
     "una-bendicion-fue-golpeada-resistio",
@@ -3585,7 +3617,8 @@ const articleSlugs = {
     "una-rebanada-de-cerebro-de-pulpo",
     "bajo-el-chip-atomico",
     "huecos-a-todas-las-escalas",
-    "una-lamina-de-nitruro-de-boro"
+    "una-lamina-de-nitruro-de-boro",
+    null
   ],
   "he": [
     "a-blessing-was-struck-it-held",
@@ -3621,7 +3654,8 @@ const articleSlugs = {
     "a-slice-of-octopus-brain",
     "under-the-atom-chip",
     "gaps-at-every-scale",
-    "a-flake-of-boron-nitride"
+    "a-flake-of-boron-nitride",
+    null
   ]
 };
 /* /build:slugs */
