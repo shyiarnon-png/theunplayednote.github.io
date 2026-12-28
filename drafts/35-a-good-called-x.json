@@ -21,7 +21,7 @@
           "Le nom de Mehlhorn est sur les deux articles."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [
         {
@@ -29,7 +29,8 @@
           "message": "News source no longer contains 'Source: H. Akrami et al., \"EFX Need Not Exist,\" arXiv:2604.18216 (2026).'."
         }
       ],
-      "at": 1798453590
+      "at": 1798453590,
+      "approved_at": 1798453661
     },
     "es": {
       "edition": {
