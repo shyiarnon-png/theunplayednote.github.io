@@ -56,6 +56,32 @@
         }
       ],
       "at": 1798453590
+    },
+    "es": {
+      "edition": {
+        "slug": "un-bien-llamado-x",
+        "title": "Un bien llamado x.",
+        "subtitle": "Una pregunta sobre la división justa que acabó girando en torno a un solo objeto.",
+        "lede": "En un preprint publicado en abril de 2026 y revisado en noviembre, Hannaneh Akrami, Simon Mackenzie, Alexander Mayorov, Kurt Mehlhorn, Shreyas Srinivas, Mashbat Suzuki y Christoph…",
+        "source": "Source: H. Akrami et al., \"EFX Need Not Exist,\" arXiv:2604.18216 (2026).",
+        "tag": "Mundo judío",
+        "news": {
+          "source": "Source: H. Akrami et al., \"EFX Need Not Exist,\" arXiv:2604.18216 (2026).",
+          "text": "En un preprint publicado en abril de 2026 y revisado en noviembre, Hannaneh Akrami, Simon Mackenzie, Alexander Mayorov, Kurt Mehlhorn, Shreyas Srinivas, Mashbat Suzuki y Christoph Weidenbach, trabajando en Alemania y Australia, muestran que una asignación de bienes indivisibles que satisface el estándar de equidad conocido como EFX no siempre existe. Quanta Magazine informó del resultado el 2 de diciembre."
+        },
+        "body": [
+          "Supongamos que varias personas deben dividir una colección de bienes que no se pueden cortar, y cada una valora los bienes a su manera. En 2016 un grupo de economistas y científicos de la computación propuso un estándar exigente para tal división, al que llamaron EFX: siempre que una persona envidie la parte de otra, la envidia tiene que desaparecer una vez que se retira cualquier objeto individual, sea cual sea, de esa parte.",
+          "Durante diez años cada demostración iba por el mismo camino. Benjamin Plaut y Tim Roughgarden mostraron que una división EFX siempre existe para dos personas, cualesquiera que sean sus valores, y para cualquier número de personas que valoran las cosas de forma idéntica. Ryoga Mahara mostró que existe siempre que los bienes superen a las personas en no más de tres. En 2020 Bhaskar Ray Chaudhury, Jugal Garg y Kurt Mehlhorn lo demostraron para tres personas cuyos valores simplemente se suman, de modo que un lote vale exactamente la suma de sus objetos. El sentimiento de la comunidad, dijo Garg a Quanta Magazine, era «que existe, [y] solo necesitamos demostrarlo».",
+          "Mehlhorn, en el Instituto Max Planck de Informática en Saarbrücken, entregó la pregunta a una máquina, para valores que no tienen por qué sumarse. Con su colega Christoph Weidenbach la escribió como una fórmula lógica que un solucionador podía resolver en uno u otro sentido. Para tres personas y siete bienes, el solucionador corrió unas treinta horas y produjo una demostración, de unos treinta gigabytes, de que no existe ningún contraejemplo. Una versión posterior del artículo añade una demostración escrita a mano.",
+          "Para ocho bienes, el solucionador devolvió tres conjuntos de valores para los que no existe ninguna división EFX. En Sídney, Mashbat Suzuki y Simon Mackenzie encontraron una construcción más simple, y los dos grupos publicaron juntos. El ejemplo del artículo tiene tres personas y ocho bienes: dos de un tipo A, dos de un tipo B, dos de un tipo C, y dos bienes únicos, x e y. Las preferencias entre pares de bienes primero reducen las divisiones justas a una sola. La construcción entonces sube el valor de ciertos tríos de bienes a los ojos de ciertas personas, lo bastante para echar a perder esa división. Cada trío elevado contiene el bien x, y solo una persona puede tener x, así que ninguna división justa nueva ocupa su lugar. La misma construcción funciona para cualquier número de personas una vez que hay al menos cinco bienes más que personas.",
+          "Si una división EFX existe siempre cuando los valores se suman, para cuatro personas o más, sigue abierto. El teorema de 2020 para tres personas se mantiene.",
+          "El nombre de Mehlhorn está en ambos artículos."
+        ]
+      },
+      "approved": false,
+      "provider": "xai",
+      "findings": [],
+      "at": 1798453611
     }
   },
   "order": 35,
