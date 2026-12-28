@@ -53,10 +53,11 @@
           "El nombre de Mehlhorn está en ambos artículos."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [],
-      "at": 1798453611
+      "at": 1798453611,
+      "approved_at": 1798453664
     },
     "he": {
       "edition": {
