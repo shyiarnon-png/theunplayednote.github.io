@@ -1128,12 +1128,21 @@
     <loc>https://theunplayednote.com/en/a-good-called-x/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/a-good-called-x/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/un-bien-appele-x/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://theunplayednote.com/es/un-bien-llamado-x/"/>
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://theunplayednote.com/fr/un-bien-appele-x/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/a-good-called-x/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/un-bien-appele-x/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://theunplayednote.com/es/un-bien-llamado-x/"/>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://theunplayednote.com/es/un-bien-llamado-x/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://theunplayednote.com/en/a-good-called-x/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://theunplayednote.com/fr/un-bien-appele-x/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://theunplayednote.com/es/un-bien-llamado-x/"/>
     <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>
