@@ -510,6 +510,13 @@
 
     <div class="articles" id="article-list">
     <!-- build:list -->
+    <a class="article-entry" href="/en/a-good-called-x/" onclick="return handleArticleClick(event, 35)">
+      <div class="article-source">Jewish World &nbsp;&middot;&nbsp; Source: H. Akrami et al., "EFX Need Not Exist," arXiv:2604.18216 (2026).</div>
+      <h2 class="article-title">A good called x</h2>
+      <p class="article-subtitle">A question in fair division that came to turn on one item.</p>
+      <p class="article-lede">In a preprint posted in April 2026 and revised in November, Hannaneh Akrami, Simon Mackenzie, Alexander Mayorov, Kurt Mehlhorn, Shreyas Srinivas, Mashbat Suzuki and Christoph…</p>
+      <span class="read-more">Read</span>
+    </a>
     <a class="article-entry" href="/en/points-on-a-drumhead/" onclick="return handleArticleClick(event, 34)">
       <div class="article-source">Jewish World &nbsp;&middot;&nbsp; Source: S. Bagon, M. Kichler and M. Sheinin, "Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations," CVPR 2026; preprint at arXiv:2604.26678.</div>
       <h2 class="article-title">Points on a drumhead</h2>
@@ -1473,6 +1480,25 @@ const articles = {
         "On an automated estimate of perceived quality, out of five, the method averaged about 2, against roughly 1.5 for the others. On three objects, the drum among them, another method did better. The authors describe their model as a simplified linear one, and soft objects, which vibrate mostly at low frequencies, pulled the results down.",
         "The objects in the test included a trash can, a ring binder, a plate and a yoga block. \"It worked better with objects you can tap on than with soft objects,\" Sheinin said."
       ]
+    },
+    {
+      "source": "Source: H. Akrami et al., \"EFX Need Not Exist,\" arXiv:2604.18216 (2026).",
+      "tag": "Jewish World",
+      "title": "A good called x",
+      "subtitle": "A question in fair division that came to turn on one item.",
+      "lede": "In a preprint posted in April 2026 and revised in November, Hannaneh Akrami, Simon Mackenzie, Alexander Mayorov, Kurt Mehlhorn, Shreyas Srinivas, Mashbat Suzuki and Christoph…",
+      "news": {
+        "source": "Source: H. Akrami et al., \"EFX Need Not Exist,\" arXiv:2604.18216 (2026).",
+        "text": "In a preprint posted in April 2026 and revised in November, Hannaneh Akrami, Simon Mackenzie, Alexander Mayorov, Kurt Mehlhorn, Shreyas Srinivas, Mashbat Suzuki and Christoph Weidenbach, working in Germany and Australia, show that an allocation of indivisible goods satisfying the fairness standard known as EFX does not always exist. Quanta Magazine reported the result on December 2."
+      },
+      "body": [
+        "Suppose several people must divide a collection of goods that cannot be cut, and each values the goods in a way of their own. In 2016 a group of economists and computer scientists proposed a demanding standard for such a division, which they called EFX: whenever one person envies another's share, the envy has to disappear once any single item, whichever it is, is taken out of that share.",
+        "For ten years every proof went the same way. Benjamin Plaut and Tim Roughgarden showed that an EFX division always exists for two people, whatever their values, and for any number of people who value things identically. Ryoga Mahara showed it exists whenever the goods outnumber the people by no more than three. In 2020 Bhaskar Ray Chaudhury, Jugal Garg and Kurt Mehlhorn proved it for three people whose values simply add up, so that a bundle is worth exactly the sum of its items. The community's feeling, Garg told Quanta Magazine, was \"that it exists, [and] we just need to prove it.\"",
+        "Mehlhorn, at the Max Planck Institute for Informatics in Saarbrücken, handed the question to a machine, for values that need not add up. With his colleague Christoph Weidenbach he wrote it as a logical formula that a solver could settle either way. For three people and seven goods, the solver ran for about thirty hours and produced a proof, some thirty gigabytes long, that no counterexample exists. A later version of the paper adds a proof written out by hand.",
+        "For eight goods, the solver returned three sets of values for which no EFX division exists. In Sydney, Mashbat Suzuki and Simon Mackenzie found a simpler construction, and the two groups published together. The paper's example has three people and eight goods: two of a type A, two of a type B, two of a type C, and two single goods, x and y. Preferences between pairs of goods first narrow the fair divisions down to a single one. The construction then raises the value of certain trios of goods in certain people's eyes, enough to spoil that division. Every raised trio contains the good x, and only one person can hold x, so no new fair division takes its place. The same construction works for any number of people once there are at least five more goods than people.",
+        "Whether an EFX division always exists when values add up, for four people or more, is still open. The 2020 theorem for three people stands.",
+        "Mehlhorn's name is on both papers."
+      ]
     }
   ],
   "fr": [
@@ -2166,7 +2192,8 @@ const articles = {
         "Sur une estimation automatisée de la qualité perçue, sur cinq, la méthode a atteint en moyenne environ 2, contre à peu près 1,5 pour les autres. Sur trois objets, le tambour parmi eux, une autre méthode a fait mieux. Les auteurs décrivent leur modèle comme un modèle linéaire simplifié, et les objets mous, qui vibrent surtout aux basses fréquences, ont tiré les résultats vers le bas.",
         "Les objets du test comprenaient une poubelle, un classeur à anneaux, une assiette et un bloc de yoga. « Ça marchait mieux avec les objets qu'on peut tapoter qu'avec les objets mous », a dit Sheinin."
       ]
-    }
+    },
+    null
   ],
   "es": [
     {
@@ -2859,7 +2886,8 @@ const articles = {
         "En una estimación automatizada de calidad percibida, sobre cinco, el método promedió alrededor de 2, frente a aproximadamente 1,5 de los otros. En tres objetos, el tambor entre ellos, otro método lo hizo mejor. Los autores describen su modelo como uno lineal simplificado, y los objetos blandos, que vibran sobre todo a frecuencias bajas, tiraron de los resultados hacia abajo.",
         "Los objetos de la prueba incluían un cubo de basura, una carpeta de anillas, un plato y un bloque de yoga. «Funcionaba mejor con objetos que se pueden golpear que con objetos blandos», dijo Sheinin."
       ]
-    }
+    },
+    null
   ],
   "he": [
     {
@@ -3552,7 +3580,8 @@ const articles = {
         "בהערכה אוטומטית של איכות נתפסת, מתוך חמש, השיטה הגיעה בממוצע לכ־2, מול בערך 1.5 לאחרות. על שלושה חפצים, התוף ביניהם, שיטה אחרת עשתה טוב יותר. המחברים מתארים את המודל שלהם כמודל ליניארי מפושט, וחפצים רכים, הרוטטים בעיקר בתדרים נמוכים, משכו את התוצאות כלפי מטה.",
         "החפצים במבחן כללו פח אשפה, קלסר טבעות, צלחת ובלוק יוגה. ״זה עבד טוב יותר עם חפצים שאפשר להקיש עליהם מאשר עם חפצים רכים,״ אמר שיינין."
       ]
-    }
+    },
+    null
   ]
 };
 /* /build:articles */
@@ -3601,7 +3630,8 @@ const articleSlugs = {
     "under-the-atom-chip",
     "gaps-at-every-scale",
     "a-flake-of-boron-nitride",
-    "points-on-a-drumhead"
+    "points-on-a-drumhead",
+    "a-good-called-x"
   ],
   "fr": [
     "une-benediction-a-ete-frappee-elle-a-tenu",
@@ -3638,7 +3668,8 @@ const articleSlugs = {
     "sous-la-puce-atomique",
     "des-lacunes-a-chaque-echelle",
     "un-flocon-de-nitrure-de-bore",
-    "des-points-sur-une-peau-de-tambour"
+    "des-points-sur-une-peau-de-tambour",
+    null
   ],
   "es": [
     "una-bendicion-fue-golpeada-resistio",
@@ -3675,7 +3706,8 @@ const articleSlugs = {
     "bajo-el-chip-atomico",
     "huecos-a-todas-las-escalas",
     "una-lamina-de-nitruro-de-boro",
-    "puntos-en-un-parche-de-tambor"
+    "puntos-en-un-parche-de-tambor",
+    null
   ],
   "he": [
     "a-blessing-was-struck-it-held",
@@ -3712,7 +3744,8 @@ const articleSlugs = {
     "under-the-atom-chip",
     "gaps-at-every-scale",
     "a-flake-of-boron-nitride",
-    "points-on-a-drumhead"
+    "points-on-a-drumhead",
+    null
   ]
 };
 /* /build:slugs */

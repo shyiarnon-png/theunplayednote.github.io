@@ -1,0 +1,26 @@
+{
+  "order": 35,
+  "published": "2026-12-28",
+  "editions": {
+    "en": {
+      "slug": "a-good-called-x",
+      "title": "A good called x",
+      "subtitle": "A question in fair division that came to turn on one item.",
+      "lede": "In a preprint posted in April 2026 and revised in November, Hannaneh Akrami, Simon Mackenzie, Alexander Mayorov, Kurt Mehlhorn, Shreyas Srinivas, Mashbat Suzuki and Christoph…",
+      "source": "Source: H. Akrami et al., \"EFX Need Not Exist,\" arXiv:2604.18216 (2026).",
+      "tag": "Jewish World",
+      "news": {
+        "source": "Source: H. Akrami et al., \"EFX Need Not Exist,\" arXiv:2604.18216 (2026).",
+        "text": "In a preprint posted in April 2026 and revised in November, Hannaneh Akrami, Simon Mackenzie, Alexander Mayorov, Kurt Mehlhorn, Shreyas Srinivas, Mashbat Suzuki and Christoph Weidenbach, working in Germany and Australia, show that an allocation of indivisible goods satisfying the fairness standard known as EFX does not always exist. Quanta Magazine reported the result on December 2."
+      },
+      "body": [
+        "Suppose several people must divide a collection of goods that cannot be cut, and each values the goods in a way of their own. In 2016 a group of economists and computer scientists proposed a demanding standard for such a division, which they called EFX: whenever one person envies another's share, the envy has to disappear once any single item, whichever it is, is taken out of that share.",
+        "For ten years every proof went the same way. Benjamin Plaut and Tim Roughgarden showed that an EFX division always exists for two people, whatever their values, and for any number of people who value things identically. Ryoga Mahara showed it exists whenever the goods outnumber the people by no more than three. In 2020 Bhaskar Ray Chaudhury, Jugal Garg and Kurt Mehlhorn proved it for three people whose values simply add up, so that a bundle is worth exactly the sum of its items. The community's feeling, Garg told Quanta Magazine, was \"that it exists, [and] we just need to prove it.\"",
+        "Mehlhorn, at the Max Planck Institute for Informatics in Saarbrücken, handed the question to a machine, for values that need not add up. With his colleague Christoph Weidenbach he wrote it as a logical formula that a solver could settle either way. For three people and seven goods, the solver ran for about thirty hours and produced a proof, some thirty gigabytes long, that no counterexample exists. A later version of the paper adds a proof written out by hand.",
+        "For eight goods, the solver returned three sets of values for which no EFX division exists. In Sydney, Mashbat Suzuki and Simon Mackenzie found a simpler construction, and the two groups published together. The paper's example has three people and eight goods: two of a type A, two of a type B, two of a type C, and two single goods, x and y. Preferences between pairs of goods first narrow the fair divisions down to a single one. The construction then raises the value of certain trios of goods in certain people's eyes, enough to spoil that division. Every raised trio contains the good x, and only one person can hold x, so no new fair division takes its place. The same construction works for any number of people once there are at least five more goods than people.",
+        "Whether an EFX division always exists when values add up, for four people or more, is still open. The 2020 theorem for three people stands.",
+        "Mehlhorn's name is on both papers."
+      ]
+    }
+  }
+}
