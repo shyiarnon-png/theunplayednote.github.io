@@ -80,7 +80,7 @@
           "שמו של מלהורן מופיע על שני המאמרים."
         ]
       },
-      "approved": false,
+      "approved": true,
       "provider": "xai",
       "findings": [
         {
@@ -104,7 +104,8 @@
           "message": "Paragraph 5 has Latin text (EFX), check how it renders right to left."
         }
       ],
-      "at": 1798453648
+      "at": 1798453648,
+      "approved_at": 1798453667
     }
   },
   "order": 35,
